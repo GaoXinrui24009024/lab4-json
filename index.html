@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles</title>
+</head>
+<body>
+    <h1>User Profiles List</h1>
+    <div id="userList"></div>
+
+    <script>
+        fetch('userProfiles.json')
+            .then(response => {
+                if(!response.ok)
+                    throw new Error('Fetch error: ' + response.status)
+                else
+                    return response.json();
+            })
+            .then(data => {
+                let html = '';
+                data.users.forEach(user=>{
+                    html += `
+                        <div>
+                            <hr>
+                            <h3>${user.firstName} ${user.lastName}</h3>
+                            <p><strong>Email: </strong>${user.email}</p>
+                            <p><strong>Date of Birth: </strong>${user.dateOfBirth}</p>
+                            <p><strong>Address: </strong>${user.address.street}, ${user.address.city}, ${user.address.state}, ${user.address.zipCode}</p>
+                            <p><strong>Preferences: </strong></p>
+                            <ul>
+                                <li>Theme: ${user.preferences.theme}</li>
+                                <li>Language: ${user.preferences.language}</li>
+                                <li>Notifications: ${user.preferences.notifications ? 'Enabled' : 'Disabled'}</li>
+                                <li>Newsletter: ${user.preferences.subscription ? 'Subscribed' : 'Not Subscribed'}</li>
+                            </ul>                            
+                        </div>
+                    `;
+                });
+                document.getElementById('userList').innerHTML = html;
+            })
+            .catch(error => {
+                console.error('Failed to load json: ',error);
+                document.getElementById('userList').innerHTML = 'Failed to load json';
+            })
+    </script>
+</body>
+</html>

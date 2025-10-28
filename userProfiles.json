@@ -1,0 +1,94 @@
+{
+    "users" : [
+        {
+            "firstName" : "John",
+            "lastName" : "Smith",
+            "email" : "john.smith@email.com",
+            "dateOfBirth" : "1988-03-15",
+            "address" : {
+                "street" : "123 Main Street",
+                "city" : "New York",
+                "state" : "NY",
+                "zipCode" : "10001"
+            },
+            "preferences" : {
+                "theme" : "dark",
+                "language" : "English",
+                "notification" : true,
+                "subscription" : true
+            }
+        },
+        {
+            "firstName" : "Maria",
+            "lastName" : "Garcia",
+            "email" : "maria.garcia@email.com",
+            "dateOfBirth" : "1992-07-22",
+            "address" : {
+                "street" : "590 Oak Avenue",
+                "city" : "Los Angeles",
+                "state" : "CA",
+                "zipCode" : "90210"
+            },
+            "preferences" : {
+                "theme" : "light",
+                "language" : "Spanish",
+                "notification" : false,
+                "subscription" : true
+            }
+        },
+        {
+            "firstName" : "David",
+            "lastName" : "Johnson",
+            "email" : "david.johnson@email.com",
+            "dateOfBirth" : "1985-11-08",
+            "address" : {
+                "street" : "756 Pine Road",
+                "city" : "Chicago",
+                "state" : "IL",
+                "zipCode" : "60601"
+            },
+            "preferences" : {
+                "theme" : "auto",
+                "language" : "English",
+                "notification" : true,
+                "subscription" : false
+            }
+        },
+        {
+            "firstName" : "Sophie",
+            "lastName" : "Dubois",
+            "email" : "sophie.dubois@email.com",
+            "dateOfBirth" : "2000-09-30",
+            "address" : {
+                "street" : "268 Rue de Paris",
+                "city" : "San Francisco",
+                "state" : "CA",
+                "zipCode" : "94102"
+            },
+            "preferences" : {
+                "theme" : "dark",
+                "language" : "French",
+                "notification" : true,
+                "subscription" : true
+            }
+        },
+        {
+            "firstName" : "Kenji",
+            "lastName" : "Tanaka",
+            "email" : "kenji.tanaka@email.com",
+            "dateOfBirth" : "1998-04-18",
+            "address" : {
+                "street" : "459 Sakura Lane",
+                "city" : "Seattle",
+                "state" : "WA",
+                "zipCode" : "98101"
+            },
+            "preferences" : {
+                "theme" : "light",
+                "language" : "Japanese",
+                "notification" : false,
+                "subscription" : false
+            }
+        }
+    ] 
+}
